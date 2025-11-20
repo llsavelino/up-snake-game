@@ -1,0 +1,5 @@
+﻿  test.1.cpp
+C:\Users\lenilson.asantos1\source\repos\snake-game--up\test.1.cpp(67,15): warning C4244: 'argumento': conversão de 'time_t' para 'unsigned int', possível perda de dados
+  snake-game--up.vcxproj -> C:\Users\lenilson.asantos1\source\repos\snake-game--up\x64\Debug\snake-game--up.exe
+  'pwsh.exe' não é reconhecido como um comando interno
+  ou externo, um programa operável ou um arquivo em lotes.
